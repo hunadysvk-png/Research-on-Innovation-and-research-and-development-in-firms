@@ -1,4 +1,4 @@
-# Empirical Research Summaries: Firm Innovation, R&D & Knowledge Transfer – Jan Hunady
+# Empirical Research Summaries: Firm Innovation, University R&D & Knowledge Transfer – Jan Hunady
 
 Structured summaries, key empirical findings, and BibTeX citations for peer-reviewed publications on business R&D expenditures, firm innovation, digital market competition, university–industry knowledge transfer, academic spin-offs, patenting, and regional smart specialisation by **doc. Ing. Ján Huňady, PhD.** (Faculty of Economics, Matej Bel University in Banská Bystrica, Slovakia).
 
